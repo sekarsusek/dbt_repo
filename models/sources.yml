@@ -1,0 +1,8 @@
+sources:
+  - name: hdfc_banking
+    schema: banking
+    database: hdfc_db
+    tables:
+      - name: customers
+      - name: orders
+      - name: payment
